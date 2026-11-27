@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+:root {
+
+    /* MARCAS-----> */
+    --brand-1: #F67841;
+    --brand-2: #F3541C;
+    --brand-3: #E43A12;
+    --brand-4: #2135A6;
+
+    /* TEXTOS----> */
+    --text-primary: #292524;
+    --text-secondary: #57534e;
+    --text-tertiary: #8f8881;
+    --text-highlight: #e43a12;
+
+    /* BACKGROUNDS----> */
+    --surface-primary: #fffafa;
+    --surface-secondary: #FEE7D6;
+    --surface-desativado: #E7E5E4;
+
+    /* TRAÇOS-----> */
+    --stroke-padrao: #D6D3D1;
+    --stroke-highlight: #F3541C;
+
+    /* ERROR-----> */
+    --semantic-error: #DC2626;
+
+
+
+    /* --border-radius: 4px;
+    --transition-duration: 0.3s; */
+}
