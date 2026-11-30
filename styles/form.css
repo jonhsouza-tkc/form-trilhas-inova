@@ -1,0 +1,28 @@
+.field{
+    border: none;
+    padding: 0;
+}
+
+
+.info {
+    font-size: 1rem;
+    color: var(--text-primary);
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+}
+
+input {
+    border: 1px solid var(--stroke-padrao);
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+
+
