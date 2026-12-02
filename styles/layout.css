@@ -65,15 +65,3 @@ main {
   width: 100%;
   max-width: 32rem;
 }
-
-footer p {
-    color: #57534E;
-    font-size: 1rem;
-    font-weight: 400;
-}
-
-.destaque {
-    color: var(--text-highlight);
-    font-weight: 500;
-    font-size: 1rem;
-}

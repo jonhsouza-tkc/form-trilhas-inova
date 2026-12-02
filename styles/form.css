@@ -24,5 +24,69 @@ input {
     border-radius: 0.5rem;
 }
 
+.bloco-aceite {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.aceite {
+    color: #57534E;
+    font-size: 1rem;
+    font-weight: 400;
+    
+}
+
+.link-destaque {
+    color: var(--text-highlight);
+    font-weight: 500;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+
+
+.linha-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.linha-checkbox input[type='checkbox'] {
+  margin-top: 0.2rem;
+  width: 1.125rem;
+  height: 1.125rem;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.grupo-acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-secundario {
+    background-color: var(--surface-primary);
+    color: var(--text-highlight);
+    border-color: var(--text-highlight);
+}
+
+.btn-primario {
+    background-color: var(--brand-3);
+    color: var(--surface-primary);
+    border-color: var(--text-highlight);
+}
+
 
 
