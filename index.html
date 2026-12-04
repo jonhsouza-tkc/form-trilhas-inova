@@ -11,11 +11,86 @@
 </head>
 
 <body>
-    <header>
-        <h2>Formulário de Inscrição</h2>
-        <p>Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas</p>
-    </header>
+
+    <div class="pagina-dividida">
+
+        <main class="coluna-esquerda">
+
+            <div class="miolo">
+
+                <header>
+                    <h1 class="title">Formulário de Inscrição</h1>
+                    <p class="sub">Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas</p>
+                </header>
+
+                <form class="form" novalidate>
+                    <fieldset class="field">
+                        <legend class="info">Informações do Participante</legend>
+
+                        <div class="inputs">
+
+                            <div class="input-grupo">
+
+                                <label for="name">Nome Completo</label>
+
+                                <input type="text" name="name" id="name" placeholder="Maria Silva" autocomplete="name"
+                                    required>
+                                <span class="error-message" aria-live="polite"></span>
+
+                            </div>
+
+                            <div class="input-grupo">
+                                <label for="date">Data de Nascimento</label>
+
+                                <input type="date" name="date" id="date" required>
+                                <span class="error-message" aria-live="polite"></span>
+                            </div>
+
+                            <div class="input-grupo">
+                                <label for="cpf">CPF</label>
+
+                                <input type="text" inputmode="numeric" name="cpf" id="cpf" maxlength="14"
+                                    placeholder="000.000.000-00" required>
+                                <span class="error-message" aria-live="polite"></span>
+                            </div>
+
+
+                        </div>
+
+                    </fieldset>
+
+                    <div class="bloco-aceite">
+                        <div class="linha-checkbox">
+                            <input type="checkbox" id="aceite" name="aceite" required />
+                            <label for="aceite">
+                                Declaro que li e concordo com os
+                                <a href="#" class="link-destaque">Termos e Condições</a> e com a
+                                <a href="#" class="link-destaque">Política de Privacidade</a>.
+                            </label>
+                        </div>
+                        <span class="error-message" aria-live="polite"></span>
+                    </div>
+
+                    <div class="grupo-acoes">
+                        <button type="button" class="btn btn-secundario">cancelar</button>
+                        <button type="submit" class="btn btn-primario">Fazer Inscrição</button>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </main>
+
+        <aside class="coluna-direita">
+            <img src="./assets/images/ilustration.svg" alt="" />
+            <img src="./assets/images/logo-trilhas-inova.svg" alt="Logo Trilhas Inova" />
+        </aside>
+
+    </div>
+
 
     <script type="module" src="./scripts/main.js"></script>
 </body>
+
 </html>

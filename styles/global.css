@@ -33,9 +33,14 @@
 
     /* ERROR-----> */
     --semantic-error: #DC2626;
+}
 
-
-
-    /* --border-radius: 4px;
-    --transition-duration: 0.3s; */
+body {
+    background-color: var(--surface-primary);
+    margin-left: clamp(0px, 8vw, 6rem);
+    min-height: 100vh;
+    padding: clamp(1rem, 4vw, 3rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
