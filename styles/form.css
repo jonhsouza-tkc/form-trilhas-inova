@@ -165,4 +165,20 @@
   .btn {
     width: 100%;
   }
+
+  .error-message {
+  color: var(--semantic-error);
+  font-size: 0.75rem;
+  font-weight: 400;
+  display: block;
+}
+
+.error-message:empty {
+  display: none;
+}
+
+input.input-erro {
+  border-color: var(--semantic-error);
+  outline: none;
+}
 }
