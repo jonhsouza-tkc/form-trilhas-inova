@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -54,6 +55,34 @@
                                 <span class="error-message" aria-live="polite"></span>
                             </div>
 
+                            <div class="input-grupo">
+                                <label for="sexo">Sexo</label>
+
+                                <select name="sexo" id="sexo">
+                                    <option value="">Selecione</option>
+                                    <option value="feminino">Feminino</option>
+                                    <option value="masculino">Masculino</option>
+                                    <option value="outro">Outro</option>
+                                    <option value="nao-informar">Prefiro não informar</option>
+                                </select>
+                            </div>
+
+                            <div class="input-grupo">
+                                <label for="email">E-mail</label>
+
+                                <input type="email" name="email" id="email"
+                                    placeholder="nome@email.com" autocomplete="email" required>
+                                <span class="error-message" aria-live="polite"></span>
+                            </div>
+
+                            <div class="input-grupo">
+                                <label for="telefone">Telefone</label>
+
+                                <input type="tel" name="telefone" id="telefone"
+                                    placeholder="(98) 99999-9999" autocomplete="tel"
+                                    maxlength="15" required>
+                                <span class="error-message" aria-live="polite"></span>
+                            </div>
 
                         </div>
 
@@ -88,7 +117,6 @@
         </aside>
 
     </div>
-
 
     <script type="module" src="./scripts/main.js"></script>
 </body>
